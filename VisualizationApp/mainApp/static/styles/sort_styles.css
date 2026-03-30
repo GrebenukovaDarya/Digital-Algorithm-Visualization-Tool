@@ -1,0 +1,73 @@
+
+
+
+
+
+.element{
+    fill: #9682e5;
+    text-align: center;
+    
+    background-color: rgb(211, 211, 255);
+    text-anchor: middle;
+    
+}
+.sortedElement{
+    fill: #7CFC00;
+}
+.activeElement{
+    fill: #d4bbff;
+}
+.selectedElement{
+    fill: #6854b6;
+}
+.element-text{
+    fill: #f7fcfe;
+}
+
+
+#statistic-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.statistic{
+    color: white;
+    width: 30%;
+    border-radius: 8px;
+    text-align: center;
+    background-color:#836ed7;
+
+}
+
+
+/*
+.test{
+    color: #f7fcfe;
+}
+
+.message{
+    background-color: #f7fcfe;
+    text-align: center;
+    padding: 15px;
+}
+    */
+
+/*
+circle{
+    text-align: center;
+    background-color: rgb(211, 211, 255);
+}
+*/
+
+/*
+.error-field{
+    border-color: rgb(160, 42, 42);
+    background-color: #f9adc1;
+}
+
+
+#error-mes{
+    background-color: #d6ffad;
+}
+    */

@@ -1,0 +1,87 @@
+#dataInputTable {
+    border-collapse: separate;
+    border-spacing: 3px;
+    background-color: #9682e5;
+    border-radius: 5px
+}
+#dataInputTable td{
+    background-color: #e9e4ff;
+    padding: 3px;
+    min-width: 30px;
+    min-height: 30px;
+    border-radius: 3px;
+    text-align: center;
+}
+
+
+#algorithmResult {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+#answerField, #compField {
+    margin: 5px;
+    color: white;
+    width: 30%;
+    border-radius: 5px;
+    text-align: center;
+    background-color:#836ed7;
+}
+
+.element{
+    fill: #cdc2f9;
+    stroke: #9682e5;
+    stroke-width: 3;
+    text-align: center;
+    
+    background-color: rgb(211, 211, 255);
+    text-anchor: middle;
+    
+}
+.element-text{
+    text-anchor: middle;
+    fill: #524193;
+    font-size: 15px;
+    font-weight: bold;
+    pointer-events: none;
+}
+.selectedElement {
+    fill: #95e06c;
+    stroke: #3d802e;
+}
+.incorrectLine {
+    stroke-dasharray: 5;
+    stroke: #ba3225;
+    stroke-width: 4;
+}
+
+.line {
+    stroke: #3f2e85;
+    stroke-width: 3;
+}
+.line-text {
+    text-anchor: middle;
+    fill: #f1edff;
+    font-size: 24px;
+    font-weight:800;
+    pointer-events: none;
+    stroke: #524193;
+    stroke-width: 1.5; 
+} 
+
+.notSelected {
+    stroke: rgba(134, 123, 181, 0.274);
+    stroke-width: 4;
+}
+.selectedLine{
+    stroke: #61ca3f;
+    stroke-width: 4;
+}
+
+.incorrectLine {
+    stroke-dasharray: 5;
+    stroke: #ba3225;
+    stroke-width: 4;
+}

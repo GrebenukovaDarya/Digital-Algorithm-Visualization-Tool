@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Algorithm Visualization</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+  
+<!--    {% load static %}-->
+  <link rel="stylesheet" href="{% static 'styles/main_style.css' %}">
+  <script src="https://d3js.org/d3.v7.min.js" ></script>
+
+</head>
+<body>
+
+  <main class="container">
+
+    <div class="menu" id="menu-items">
+      <div class="menu-item"><a href="{% url 'sort' %}">Сортировки</a></div>
+      <div class="menu-item"><a href="{% url 'graph' %}">Графы</a></div>
+      <div class="menu-item active-menu-item">Профиль</div>
+    </div>
+
+    <div class="main-content d-flex column">
+
+      <div class="d-flex row">
+        <div class="card-body">
+          <table class="table">
+              <tr>
+                  <th>Логин:</th>
+                  <td>{{ user.login }}</td>
+              </tr>
+              <tr>
+                  <th>Имя пользователя:</th>
+                  <td>{{ user.username }}</td>
+              </tr>
+          </table>
+
+          <a href="{% url 'logout' %}" class="btn btn-danger">Выйти</a>
+      </div>
+      </div>
+
+      <div class="d-flex row">
+        <div class="card-body">
+          <h2>Прогресс обучения</h2>
+          <table class="table">
+              {% for section_data in sections_data %}
+              <tr class="table_label">
+                  <th class="table_label"> <h4>{{ section_data.section.section_name }}</h4></th>
+                  <td class="table_label">{{ section_data.total_tasks }}</td>
+              </tr>
+              <div>
+                  {% for algorithm_data in section_data.algorithms %}
+                  <tr>
+                      <th>{{ algorithm_data.algorithm.algorithm_name }}</th>
+                      <td>{{ algorithm_data.total_tasks }}</td>
+                  </tr>
+                  {% endfor %}
+              </div>
+
+                {% endfor %}
+          </table>
+
+      </div>
+      </div>
+
+
+    </div>
+
+  </main>
+
+</body>
+</html>
